@@ -1,0 +1,343 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+  ~ Copyright (C) 2012 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License
+  --><resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+  <!-- Action string for calling a custom phone number -->
+    <string name="call_custom">Gọi <xliff:g id="custom">%s</xliff:g></string>
+  <!-- Action string for calling a home phone number -->
+  <string name="call_home">Gọi nhà riêng</string>
+  <!-- Action string for calling a mobile phone number -->
+  <string name="call_mobile">Gọi di động</string>
+  <!-- Action string for calling a work phone number -->
+  <string name="call_work">Gọi cơ quan</string>
+  <!-- Action string for calling a work fax phone number -->
+  <string name="call_fax_work">Gọi fax cơ quan</string>
+  <!-- Action string for calling a home fax phone number -->
+  <string name="call_fax_home">Gọi fax nhà riêng</string>
+  <!-- Action string for calling a pager phone number -->
+  <string name="call_pager">Gọi máy nhắn tin</string>
+  <!-- Action string for calling an other phone number -->
+  <string name="call_other">Gọi</string>
+  <!-- Action string for calling a callback number -->
+  <string name="call_callback">Gọi lại</string>
+  <!-- Action string for calling a car phone number -->
+  <string name="call_car">Gọi ô tô</string>
+  <!-- Action string for calling a company main phone number -->
+  <string name="call_company_main">Gọi số chính công ty</string>
+  <!-- Action string for calling a ISDN phone number -->
+  <string name="call_isdn">Gọi ISDN</string>
+  <!-- Action string for calling a main phone number -->
+  <string name="call_main">Gọi số chính</string>
+  <!-- Action string for calling an other fax phone number -->
+  <string name="call_other_fax">Gọi fax</string>
+  <!-- Action string for calling a radio phone number -->
+  <string name="call_radio">Gọi bộ đàm</string>
+  <!-- Action string for calling a Telex phone number -->
+  <string name="call_telex">Gọi telex</string>
+  <!-- Action string for calling a TTY/TDD phone number -->
+  <string name="call_tty_tdd">Gọi TTY/TDD</string>
+  <!-- Action string for calling a work mobile phone number -->
+  <string name="call_work_mobile">Gọi di động cơ quan</string>
+  <!-- Action string for calling a work pager phone number -->
+  <string name="call_work_pager">Gọi máy nhắn tin cơ quan</string>
+  <!-- Action string for calling an assistant phone number -->
+    <string name="call_assistant">Gọi <xliff:g id="assistant">%s</xliff:g></string>
+  <!-- Action string for calling a MMS phone number -->
+  <string name="call_mms">Gọi MMS</string>
+
+  <!-- Action string for sending an SMS to a custom phone number -->
+    <string name="sms_custom">Nhắn tin <xliff:g id="custom">%s</xliff:g></string>
+  <!-- Action string for sending an SMS to a home phone number -->
+  <string name="sms_home">Nhắn tin nhà riêng</string>
+  <!-- Action string for sending an SMS to a mobile phone number -->
+  <string name="sms_mobile">Nhắn tin di động</string>
+  <!-- Action string for sending an SMS to a work phone number -->
+  <string name="sms_work">Nhắn tin cơ quan</string>
+  <!-- Action string for sending an SMS to a work fax phone number -->
+  <string name="sms_fax_work">Nhắn tin fax cơ quan</string>
+  <!-- Action string for sending an SMS to a home fax phone number -->
+  <string name="sms_fax_home">Nhắn tin fax nhà riêng</string>
+  <!-- Action string for sending an SMS to a pager phone number -->
+  <string name="sms_pager">Nhắn tin máy nhắn tin</string>
+  <!-- Action string for sending an SMS to an other phone number -->
+  <string name="sms_other">Nhắn tin</string>
+  <!-- Action string for sending an SMS to a callback number -->
+  <string name="sms_callback">Nhắn tin gọi lại</string>
+  <!-- Action string for sending an SMS to a car phone number -->
+  <string name="sms_car">Nhắn tin ô tô</string>
+  <!-- Action string for sending an SMS to a company main phone number -->
+  <string name="sms_company_main">Nhắn tin số chính công ty</string>
+  <!-- Action string for sending an SMS to a ISDN phone number -->
+  <string name="sms_isdn">Nhắn tin ISDN</string>
+  <!-- Action string for sending an SMS to a main phone number -->
+  <string name="sms_main">Nhắn tin số chính</string>
+  <!-- Action string for sending an SMS to an other fax phone number -->
+  <string name="sms_other_fax">Nhắn tin fax</string>
+  <!-- Action string for sending an SMS to a radio phone number -->
+  <string name="sms_radio">Nhắn tin bộ đàm</string>
+  <!-- Action string for sending an SMS to a Telex phone number -->
+  <string name="sms_telex">Nhắn tin telex</string>
+  <!-- Action string for sending an SMS to a TTY/TDD phone number -->
+  <string name="sms_tty_tdd">Nhắn tin TTY/TDD</string>
+  <!-- Action string for sending an SMS to a work mobile phone number -->
+  <string name="sms_work_mobile">Nhắn tin di động cơ quan</string>
+  <!-- Action string for sending an SMS to a work pager phone number -->
+  <string name="sms_work_pager">Nhắn tin máy nhắn tin cơ quan</string>
+  <!-- Action string for sending an SMS to an assistant phone number -->
+    <string name="sms_assistant">Nhắn tin <xliff:g id="assistant">%s</xliff:g></string>
+  <!-- Action string for sending an SMS to a MMS phone number -->
+  <string name="sms_mms">Nhắn tin MMS</string>
+
+  <!-- Title of the confirmation dialog for clearing frequents. [CHAR LIMIT=37] -->
+  <string name="clearFrequentsConfirmation_title">Xóa liên hệ thường xuyên?</string>
+
+  <!-- Confirmation dialog for clearing frequents. [CHAR LIMIT=NONE] -->
+    <string name="clearFrequentsConfirmation">Thao tác này sẽ xóa danh sách liên hệ thường xuyên trong ứng dụng Danh bạ và Điện thoại, đồng thời buộc ứng dụng email học lại thói quen gửi thư từ đầu.</string>
+
+  <!-- Title of the "Clearing frequently contacted" progress-dialog [CHAR LIMIT=35] -->
+  <string name="clearFrequentsProgress_title">Đang xóa liên hệ thường xuyên\u2026</string>
+
+  <!-- The label in section header in the contact list for a contact directory [CHAR LIMIT=128] -->
+  <string name="directory_search_label">Thư mục</string>
+
+  <!-- The label in section header in the contact list for a work contact directory [CHAR LIMIT=128] -->
+  <string name="directory_search_label_work">Thư mục công việc</string>
+
+  <!-- Shown as the display name for a person when the name is missing or unknown. [CHAR LIMIT=18]-->
+  <string name="missing_name">(Không có tên)</string>
+
+  <!-- Contact list filter selection indicating that the list shows all work contacts with phone numbers [CHAR LIMIT=64] -->
+
+  <!-- Button to view the updates from the current group on the group detail page [CHAR LIMIT=25] -->
+  <string name="view_updates_from_group">Xem cập nhật</string>
+
+  <!-- Title for data source when creating or editing a contact that doesn't
+       belong to a specific account.  This contact will only exist on the device
+       and will not be synced. -->
+  <string name="account_phone">Chỉ trên thiết bị, chưa đồng bộ</string>
+
+  <!-- Header that expands to list all name types when editing a structured name of a contact
+       [CHAR LIMIT=20] -->
+  <string name="nameLabelsGroup">Tên</string>
+
+  <!-- Header that expands to list all nickname types when editing a nickname of a contact
+       [CHAR LIMIT=20] -->
+  <string name="nicknameLabelsGroup">Biệt danh</string>
+
+  <!-- Field title for the full name of a contact [CHAR LIMIT=64]-->
+  <string name="full_name">Tên</string>
+  <!-- Field title for the given name of a contact -->
+  <string name="name_given">Tên</string>
+  <!-- Field title for the family name of a contact -->
+  <string name="name_family">Họ</string>
+  <!-- Field title for the prefix name of a contact -->
+  <string name="name_prefix">Tiền tố tên</string>
+  <!-- Field title for the middle name of a contact -->
+  <string name="name_middle">Tên đệm</string>
+  <!-- Field title for the suffix name of a contact -->
+  <string name="name_suffix">Hậu tố tên</string>
+
+  <!-- Field title for the phonetic name of a contact [CHAR LIMIT=64]-->
+  <string name="name_phonetic">Tên phiên âm</string>
+
+  <!-- Field title for the phonetic given name of a contact -->
+  <string name="name_phonetic_given">Tên phiên âm</string>
+  <!-- Field title for the phonetic middle name of a contact -->
+  <string name="name_phonetic_middle">Tên đệm phiên âm</string>
+  <!-- Field title for the phonetic family name of a contact -->
+  <string name="name_phonetic_family">Họ phiên âm</string>
+
+  <!-- Header that expands to list all of the types of phone numbers when editing or creating a
+       phone number for a contact [CHAR LIMIT=20] -->
+  <string name="phoneLabelsGroup">Điện thoại</string>
+
+  <!-- Header that expands to list all of the types of email addresses when editing or creating
+       an email address for a contact [CHAR LIMIT=20] -->
+  <string name="emailLabelsGroup">Email</string>
+
+  <!-- Header that expands to list all of the types of postal addresses when editing or creating
+       an postal address for a contact [CHAR LIMIT=20] -->
+  <string name="postalLabelsGroup">Địa chỉ</string>
+
+  <!-- Header that expands to list all of the types of IM account when editing or creating an IM
+       account for a contact [CHAR LIMIT=20] -->
+  <string name="imLabelsGroup">Tin nhắn nhanh (IM)</string>
+
+  <!-- Header that expands to list all organization types when editing an organization of a
+       contact [CHAR LIMIT=20] -->
+  <string name="organizationLabelsGroup">Tổ chức</string>
+
+  <!-- Header for the list of all relationships for a contact [CHAR LIMIT=20] -->
+  <string name="relationLabelsGroup">Mối quan hệ</string>
+
+  <!-- Header that expands to list all event types when editing an event of a contact
+       [CHAR LIMIT=20] -->
+  <string name="eventLabelsGroup">Ngày đặc biệt</string>
+
+  <!-- Generic action string for text messaging a contact. Used by AccessibilityService to
+       announce the purpose of the view. [CHAR LIMIT=NONE] -->
+  <string name="sms">Tin nhắn văn bản</string>
+
+  <!-- Field title for the full postal address of a contact [CHAR LIMIT=64]-->
+  <string name="postal_address">Địa chỉ</string>
+
+  <!-- Hint text for the organization name when editing -->
+  <string name="ghostData_company">Công ty</string>
+
+  <!-- Hint text for the organization title when editing -->
+  <string name="ghostData_title">Chức danh</string>
+
+  <!-- The label describing the Notes field of a contact. This field allows free form text entry
+       about a contact -->
+  <string name="label_notes">Ghi chú</string>
+
+  <!-- The label describing the SIP address field of a contact. [CHAR LIMIT=20] -->
+  <string name="label_sip_address">SIP</string>
+
+  <!-- Header that expands to list all website types when editing a website of a contact
+       [CHAR LIMIT=20] -->
+  <string name="websiteLabelsGroup">Trang web</string>
+
+  <!-- Header for the list of all groups for a contact [CHAR LIMIT=20] -->
+  <string name="groupsLabel">Nhóm</string>
+
+  <!-- Action string for sending an email to a home email address -->
+  <string name="email_home">Email nhà riêng</string>
+  <!-- Action string for sending an email to a mobile email address -->
+  <string name="email_mobile">Email di động</string>
+  <!-- Action string for sending an email to a work email address -->
+  <string name="email_work">Email cơ quan</string>
+  <!-- Action string for sending an email to an other email address -->
+  <string name="email_other">Email</string>
+  <!-- Action string for sending an email to a custom email address -->
+  <string name="email_custom">Email <xliff:g id="custom">%s</xliff:g></string>
+
+  <!-- Generic action string for sending an email -->
+  <string name="email">Email</string>
+
+  <!-- Field title for the street of a structured postal address of a contact -->
+  <string name="postal_street">Đường</string>
+  <!-- Field title for the city of a structured postal address of a contact -->
+  <string name="postal_city">Thành phố</string>
+  <!-- Field title for the region, or state, of a structured postal address of a contact -->
+  <string name="postal_region">Tỉnh/Bang</string>
+  <!-- Field title for the postal code of a structured postal address of a contact -->
+  <string name="postal_postcode">Mã bưu chính</string>
+  <!-- Field title for the country of a structured postal address of a contact -->
+  <string name="postal_country">Quốc gia</string>
+
+  <!-- Action string for viewing a home postal address -->
+  <string name="map_home">Xem địa chỉ nhà riêng</string>
+  <!-- Action string for viewing a work postal address -->
+  <string name="map_work">Xem địa chỉ cơ quan</string>
+  <!-- Action string for viewing an other postal address -->
+  <string name="map_other">Xem địa chỉ</string>
+  <!-- Action string for viewing a custom postal address -->
+  <string name="map_custom">Xem địa chỉ <xliff:g id="custom">%s</xliff:g></string>
+
+  <!-- Action string for starting an IM chat with the AIM protocol -->
+  <string name="chat_aim">Trò chuyện qua AIM</string>
+  <!-- Action string for starting an IM chat with the MSN or Windows Live protocol -->
+  <string name="chat_msn">Trò chuyện qua Windows Live</string>
+  <!-- Action string for starting an IM chat with the Yahoo protocol -->
+  <string name="chat_yahoo">Trò chuyện qua Yahoo</string>
+  <!-- Action string for starting an IM chat with the Skype protocol -->
+  <string name="chat_skype">Trò chuyện qua Skype</string>
+  <!-- Action string for starting an IM chat with the QQ protocol -->
+  <string name="chat_qq">Trò chuyện qua QQ</string>
+  <!-- Action string for starting an IM chat with the Google Talk protocol -->
+  <string name="chat_gtalk">Trò chuyện qua Google Talk</string>
+  <!-- Action string for starting an IM chat with the ICQ protocol -->
+  <string name="chat_icq">Trò chuyện qua ICQ</string>
+  <!-- Action string for starting an IM chat with the Jabber protocol -->
+  <string name="chat_jabber">Trò chuyện qua Jabber</string>
+
+  <!-- Generic action string for starting an IM chat -->
+  <string name="chat">Trò chuyện</string>
+
+  <!-- Label of the "sort by" display option -->
+  <string name="display_options_sort_list_by">Sắp xếp theo</string>
+
+  <!-- An allowable value for the "sort list by" contact display option  -->
+  <string name="display_options_sort_by_given_name">Tên</string>
+
+  <!-- An allowable value for the "sort list by" contact display option  -->
+  <string name="display_options_sort_by_family_name">Họ</string>
+
+  <!-- Label of the "name format" display option [CHAR LIMIT=64]-->
+  <string name="display_options_view_names_as">Định dạng tên</string>
+
+  <!-- An allowable value for the "view names as" contact display option  -->
+  <string name="display_options_view_given_name_first">Tên trước</string>
+
+  <!-- An allowable value for the "view names as" contact display option  -->
+  <string name="display_options_view_family_name_first">Họ trước</string>
+
+  <!--  The menu item to clear frequents [CHAR LIMIT=30] -->
+  <string name="menu_clear_frequents">Xóa liên hệ thường xuyên</string>
+
+  <!-- Content description for the fake action menu up button as used
+   inside search. [CHAR LIMIT=NONE] -->
+  <string name="action_menu_back_from_search">dừng tìm kiếm</string>
+
+  <!--  String describing the icon used to clear the search field -->
+  <string name="description_clear_search">Xóa tìm kiếm</string>
+
+  <!-- Title for Select Account Dialog [CHAR LIMIT=30] -->
+  <string name="select_account_dialog_title">Tài khoản</string>
+
+  <!-- Label for the check box to toggle default sim card setting [CHAR LIMIT=35]-->
+  <string name="set_default_account">Luôn dùng cho cuộc gọi</string>
+
+  <!-- String used for actions in the dialer call log and the quick contact card to initiate
+       a call to an individual.  The user is prompted to enter a note which is sent along with
+       the call (e.g. a call subject). [CHAR LIMIT=40] -->
+  <string name="call_with_a_note">Gọi kèm ghi chú</string>
+
+  <!-- Hint text shown in the call subject dialog. [CHAR LIMIT=255] -->
+  <string name="call_subject_hint">Nhập ghi chú gửi kèm cuộc gọi ...</string>
+
+  <!-- Button used to start a new call with the user entered subject. [CHAR LIMIT=32] -->
+  <string name="send_and_call_button">GỬI &amp; GỌI</string>
+
+  <!-- String used to represent the total number of characters entered for a call subject,
+       compared to the character limit.  Example: 2 / 64 -->
+  <string name="call_subject_limit"><xliff:g example="4" id="count">%1$s</xliff:g> / <xliff:g example="64" id="limit">%2$s</xliff:g></string>
+
+  <!-- String used to build a phone number type and phone number string.
+       Example: Mobile 650-555-1212  -->
+  <string name="old_call_subject_type_and_number"><xliff:g example="Mobile" id="type">%1$s</xliff:g> <xliff:g example="(650) 555-1212" id="number">%2$s</xliff:g></string>
+
+  <!-- String format to describe a tab e.g.call history tab. -->
+  <string name="tab_title">Thẻ <xliff:g id="title">%1$s</xliff:g>.</string>
+
+  <!-- String format to describe the number of unread items in a tab.
+
+      Note: AccessibilityServices use this attribute to announce what the view represents.
+            This is especially valuable for views without textual representation like ImageView.
+  -->
+  <plurals name="tab_title_with_unread_items">
+        <item quantity="one">Thẻ <xliff:g id="title">%1$s</xliff:g>. <xliff:g id="count">%2$d</xliff:g> mục chưa đọc.</item>
+        <item quantity="other">Thẻ <xliff:g id="title">%1$s</xliff:g>. <xliff:g id="count">%2$d</xliff:g> mục chưa đọc.</item>
+  </plurals>
+
+  <!-- Description string for an action button to initiate a video call from search results.
+       Note: AccessibilityServices use this attribute to announce what the view represents.
+       This is especially valuable for views without textual representation like ImageView.
+
+       [CHAR LIMIT=NONE]-->
+  <string name="description_search_video_call">Cuộc gọi video</string>
+</resources>
